@@ -65,6 +65,22 @@ class WorkParty(sequence_ordered(), ModelView, ModelSQL):
     def search_company(cls, name, clause):
         return [('work.%s' % name,) + tuple(clause[1:])]
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.party:
+            parts.append(self.party.rec_name)
+        if self.work:
+            parts.append(self.work.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('party.rec_name', *clause[1:]),
+            ('work.rec_name', *clause[1:]),
+            ]
+
 
 class Work(metaclass=PoolMeta):
     __name__ = "project.work"
