@@ -85,3 +85,23 @@ msgstr "Tercer contacte"
 msgctxt "model:project.work.summary_contacts,name:"
 msgid "Summary Contacts"
 msgstr "Resum contactes"
+
+msgctxt "model:ir.rule.group,name:rule_group_work_party_companies"
+msgid "User in companies"
+msgstr "Usuari de les empreses"
+
+msgctxt "model:project.work-party.party,string:"
+msgid "Project Work - Party"
+msgstr "Treball de projecte - Tercer"
+
+msgctxt "model:project.work.default_rule,string:"
+msgid "Project Work Default Rule"
+msgstr "Regla per defecte"
+
+msgctxt "model:project.work.default_rule-party.party,string:"
+msgid "Project Work Default Rule - Party"
+msgstr "Regla per defecte del treball de projecte - Tercer"
+
+msgctxt "model:project.work.summary_contacts,string:"
+msgid "Project Work Summary Contacts"
+msgstr "Resum dels contactes del treball"
